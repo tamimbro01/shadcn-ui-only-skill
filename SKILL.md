@@ -62,12 +62,14 @@ Do not install components, dependencies, or tooling as part of this skill. If a 
 - Do not add manual stacking values to dialogs, sheets, popovers, and other overlays whose components already manage layering.
 - Make responsive behavior intentional and verify that layouts do not overflow at narrow widths.
 
-## Make the design feel product-specific
+## Carry the product's design direction through
 
-- Start from the user's task and the product's audience, then establish one clear focal point and a readable order for the content.
-- Treat shadcn/ui primitives as a reliable interaction foundation, not a finished visual identity. Use the existing brand, semantic tokens, typography, and spacing to make the composition belong to this product.
-- Vary layout to reflect meaning. Do not put every section in an identical card or add gradients, labels, borders, and motion unless they improve understanding or use.
-- Use realistic supplied content. Keep sample data visibly illustrative, and never invent product claims, metrics, prices, or customer proof.
+- Treat shadcn/ui primitives as an interaction foundation, not a substitute for the product's visual identity. Follow the user's stated direction and the established design system.
+- For refinement, preserve current behavior, copy, and identity outside the requested scope. For redesign, keep product truth and function while changing the visual treatment; ask before altering facts or making new claims.
+- Give each screen hierarchy and a first view that makes its purpose clear. Use layout, color, type, and motion because they serve the task, not as defaults.
+- Check the finished interface at its intended sizes for contrast, readable type, spacing, responsive behavior, keyboard focus, and meaningful loading, empty, error, and disabled states.
+
+Source basis: summarized and adapted from [Impeccable's core principles](https://github.com/pbakaus/impeccable/blob/main/.claude/skills/impeccable/SKILL.md), [craft floor](https://github.com/pbakaus/impeccable/blob/main/.claude/skills/impeccable/reference/craft-floor.md), and [new-work guidance](https://github.com/pbakaus/impeccable/blob/main/.claude/skills/impeccable/reference/new-work.md).
 
 ## Common interface patterns
 
@@ -109,9 +111,3 @@ When adapting a `DESIGN.md` or brand specification:
 - Keep dialog titles, form labels, descriptions, and validation states available to assistive technology.
 - Respect reduced-motion preferences and avoid motion that obscures state changes.
 - Before finishing, inspect the changed components for correct imports and composition, then use the project's existing checks. Report anything you could not verify.
-
-## Respect the requested scope
-
-- Distinguish design discussion, critique, and implementation requests. A request to review or recommend a design is not permission to edit files.
-- When implementation is requested, change only the named screen and files directly needed for it. Preserve unrelated routes, behavior, copy, and project files.
-- Keep the shadcn conventions that support accessibility and consistency; change the visual treatment only as far as the user's brief asks.
