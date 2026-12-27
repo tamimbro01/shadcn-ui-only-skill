@@ -62,6 +62,13 @@ Do not install components, dependencies, or tooling as part of this skill. If a 
 - Do not add manual stacking values to dialogs, sheets, popovers, and other overlays whose components already manage layering.
 - Make responsive behavior intentional and verify that layouts do not overflow at narrow widths.
 
+## Make the design feel product-specific
+
+- Start from the user's task and the product's audience, then establish one clear focal point and a readable order for the content.
+- Treat shadcn/ui primitives as a reliable interaction foundation, not a finished visual identity. Use the existing brand, semantic tokens, typography, and spacing to make the composition belong to this product.
+- Vary layout to reflect meaning. Do not put every section in an identical card or add gradients, labels, borders, and motion unless they improve understanding or use.
+- Use realistic supplied content. Keep sample data visibly illustrative, and never invent product claims, metrics, prices, or customer proof.
+
 ## Common interface patterns
 
 | Need | Prefer |
@@ -102,3 +109,9 @@ When adapting a `DESIGN.md` or brand specification:
 - Keep dialog titles, form labels, descriptions, and validation states available to assistive technology.
 - Respect reduced-motion preferences and avoid motion that obscures state changes.
 - Before finishing, inspect the changed components for correct imports and composition, then use the project's existing checks. Report anything you could not verify.
+
+## Respect the requested scope
+
+- Distinguish design discussion, critique, and implementation requests. A request to review or recommend a design is not permission to edit files.
+- When implementation is requested, change only the named screen and files directly needed for it. Preserve unrelated routes, behavior, copy, and project files.
+- Keep the shadcn conventions that support accessibility and consistency; change the visual treatment only as far as the user's brief asks.
